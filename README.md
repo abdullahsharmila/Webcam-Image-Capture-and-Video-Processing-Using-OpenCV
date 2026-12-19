@@ -55,7 +55,6 @@ Release the webcam and close all OpenCV windows using `cap.release()` and `cv2.d
 
 ### Developed By: Abdullah R
 
-
 ### Register No:212223230004
 ____________________________
 
